@@ -1,32 +1,32 @@
 {
- "updated": "2026-11-28T17:41+00:00",
+ "updated": "2026-11-28T23:48+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-11-28",
-   "shear": 15.4,
+   "shear": 11.6,
    "srh": null,
-   "li": 12.5
+   "li": 11.9
   },
   {
    "date": "2026-11-29",
-   "shear": 15.5,
+   "shear": 15.1,
    "srh": null,
-   "li": 13.7
+   "li": 14.1
   },
   {
    "date": "2026-11-30",
-   "shear": 27.6,
+   "shear": 25.8,
    "srh": null,
-   "li": 8.8
+   "li": 10.2
   },
   {
    "date": "2026-12-01",
-   "shear": 16.6,
+   "shear": 23.7,
    "srh": null,
-   "li": 15.2
+   "li": 15.4
   }
  ],
  "warnings": [
@@ -36,13 +36,13 @@
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Pohjanlahti, su 11.00 - ma 14.00",
-   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aamupäivästä alkaen 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Pohjanlahti, ma 3.00 - 15.00",
+   "desc": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 30 % sunnuntain ja maanantain välisestä yöstä maanantaipäivään.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeri, la 17.08 - 20.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeri ja Merenkurkku, su 12.00 - ma 0.00",
+   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta keskipäivästä alkaen 14 m/s.",
    "lvl": 1
   }
  ],
