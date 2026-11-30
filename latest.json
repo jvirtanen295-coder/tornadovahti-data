@@ -1,48 +1,48 @@
 {
- "updated": "2026-11-29T18:00+00:00",
+ "updated": "2026-11-30T00:31+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-11-29",
-   "shear": 16.4,
+   "shear": 12.2,
    "srh": null,
-   "li": 14.3
+   "li": 15.2
   },
   {
    "date": "2026-11-30",
-   "shear": 26.0,
+   "shear": 24.2,
    "srh": null,
-   "li": 8.3
+   "li": 9.1
   },
   {
    "date": "2026-12-01",
-   "shear": 24.6,
+   "shear": 20.8,
    "srh": null,
-   "li": 15.6
+   "li": 15.4
   },
   {
    "date": "2026-12-02",
-   "shear": 13.5,
+   "shear": 16.1,
    "srh": null,
-   "li": 17.2
+   "li": 16.6
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Saaristomeri sekä paikoin Pohjanlahti, ma 0.00 - 15.00",
-   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta keskiyöstä alkaen 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Saaristomeri sekä paikoin Pohjanlahti, ma 0.02 - 15.00",
+   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 14 m/s.",
    "lvl": 1
   },
   {
    "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 0.00 - ke 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % maanantain ja tiistain välisestä yöstä tiistain ja keskiviikon väliseen yöhön.",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 14 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 17.45 - ma 0.00",
-   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeri, ke 0.00 - to 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % tiistain ja keskiviikon välisestä yöstä keskiviikon ja torstain väliseen yöhön.",
    "lvl": 1
   }
  ],
