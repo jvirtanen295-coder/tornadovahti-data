@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-01T05:58+00:00",
+ "updated": "2026-12-02T03:07+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-11-30",
-   "shear": 23.6,
-   "srh": null,
-   "li": 14.2
-  },
-  {
    "date": "2026-12-01",
-   "shear": 23.2,
+   "shear": 17.0,
    "srh": null,
-   "li": 15.3
+   "li": 15.5
   },
   {
    "date": "2026-12-02",
-   "shear": 16.4,
+   "shear": 18.1,
    "srh": null,
-   "li": 16.4
+   "li": 15.2
   },
   {
    "date": "2026-12-03",
-   "shear": 18.9,
+   "shear": 35.1,
    "srh": null,
-   "li": 2.9
+   "li": 3.9
+  },
+  {
+   "date": "2026-12-04",
+   "shear": 33.8,
+   "srh": null,
+   "li": 13.4
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 5.12 - ke 0.00",
+   "title": "POISTETTU: Keltainen tuulivaroitus merelle: Paikoin Pohjanlahti, ke 0.00 - 20.00",
+   "desc": "POISTETTU: Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ke 0.01 - to 0.00",
    "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ke 0.00 - to 0.00",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeri, to 0.00 - 20.00",
    "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 14 m/s.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen jalankulkusää: Paikoin koko maa, ti 5.12 - ke 0.00",
-   "desc": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
    "lvl": 1
   }
  ],
