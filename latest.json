@@ -1,43 +1,58 @@
 {
- "updated": "2026-12-04T04:36+00:00",
+ "updated": "2026-12-04T15:08+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-03",
-   "shear": 39.4,
-   "srh": null,
-   "li": 11.0
-  },
-  {
    "date": "2026-12-04",
-   "shear": 32.4,
+   "shear": 24.8,
    "srh": null,
-   "li": 10.8
+   "li": 12.8
   },
   {
    "date": "2026-12-05",
-   "shear": 17.5,
+   "shear": 19.4,
    "srh": null,
-   "li": 14.5
+   "li": 15.6
   },
   {
    "date": "2026-12-06",
-   "shear": 27.7,
+   "shear": 28.8,
    "srh": null,
-   "li": 5.3
+   "li": 4.6
+  },
+  {
+   "date": "2026-12-07",
+   "shear": 20.2,
+   "srh": null,
+   "li": 7.0
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen liikennesää: Paikoin maan länsiosa, pe 5.09 - 9.00",
-   "desc": "Liikennesää: Ajokeli on huono aluksi tienpintojen jäätymisen vuoksi.",
+   "title": "POISTETTU: Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Perämeren pohjoisosa, su 5.00 - ma 0.00",
+   "desc": "POISTETTU: Kovan tuulen varoitus: Kovan länsituulen todennäköisyys on 30 % sunnuntaiaamusta sunnuntain ja maanantain väliseen yöhön.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti, la 18.00 - su 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 40 % lauantaina illalla ja lauantain ja sunnuntain välisenä yönä.",
+   "title": "POISTETTU: Keltainen tuulivaroitus merelle: Selkämeren eteläosa, la 18.00 - su 5.00",
+   "desc": "POISTETTU: Kovan tuulen varoitus: Kovan länsituulen todennäköisyys on 30 % lauantaina illalla ja lauantain ja sunnuntain välisenä yönä.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 0.00 - ke 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan pohjoisen ja luoteen välisen tuulen todennäköisyys on 20 % maanantain ja tiistain välisestä yöstä tiistain ja keskiviikon väliseen yöhön.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Selkämeren eteläosa ja Perämeri, la 18.00 - su 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 70 % lauantaina illalla ja lauantain ja sunnuntain välisenä yönä.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Selkämeri, ma 18.00 - ti 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan lännen ja luoteen välisen tuulen todennäköisyys on 20 % maanantaina illalla ja maanantain ja tiistain välisenä yönä.",
    "lvl": 1
   }
  ],
