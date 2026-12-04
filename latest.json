@@ -1,38 +1,43 @@
 {
- "updated": "2026-12-03T02:43+00:00",
+ "updated": "2026-12-04T04:36+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-02",
-   "shear": 14.8,
-   "srh": null,
-   "li": 16.0
-  },
-  {
    "date": "2026-12-03",
-   "shear": 38.9,
+   "shear": 39.4,
    "srh": null,
-   "li": 3.4
+   "li": 11.0
   },
   {
    "date": "2026-12-04",
-   "shear": 29.0,
+   "shear": 32.4,
    "srh": null,
-   "li": 11.7
+   "li": 10.8
   },
   {
    "date": "2026-12-05",
-   "shear": 15.7,
+   "shear": 17.5,
    "srh": null,
-   "li": 16.8
+   "li": 14.5
+  },
+  {
+   "date": "2026-12-06",
+   "shear": 27.7,
+   "srh": null,
+   "li": 5.3
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeri, to 14.00 - 17.00",
-   "desc": "Kovan tuulen varoitus: Länsituulta iltapäivällä 14 m/s.",
+   "title": "Keltainen liikennesää: Paikoin maan länsiosa, pe 5.09 - 9.00",
+   "desc": "Liikennesää: Ajokeli on huono aluksi tienpintojen jäätymisen vuoksi.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti, la 18.00 - su 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 40 % lauantaina illalla ja lauantain ja sunnuntain välisenä yönä.",
    "lvl": 1
   }
  ],
