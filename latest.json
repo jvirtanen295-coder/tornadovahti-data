@@ -1,52 +1,47 @@
 {
- "updated": "2026-12-05T18:16+00:00",
+ "updated": "2026-12-06T00:19+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-05",
-   "shear": 13.0,
+   "shear": 11.2,
    "srh": null,
-   "li": 17.4
+   "li": 16.7
   },
   {
    "date": "2026-12-06",
-   "shear": 27.7,
+   "shear": 28.5,
    "srh": null,
-   "li": 6.5
+   "li": 4.8
   },
   {
    "date": "2026-12-07",
-   "shear": 23.5,
+   "shear": 23.2,
    "srh": null,
-   "li": 3.2
+   "li": 3.0
   },
   {
    "date": "2026-12-08",
-   "shear": 16.5,
+   "shear": 16.7,
    "srh": null,
-   "li": 5.1
+   "li": 4.2
   }
  ],
  "warnings": [
-  {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeri, ma 15.00 - ti 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lännen ja luoteen välisen tuulen todennäköisyys on 40 % maanantaipäivästä maanantain ja tiistain väliseen yöhön.",
-   "lvl": 1
-  },
   {
    "title": "Keltainen tuulivaroitus merelle: Selkämeri, su 11.00 - ma 0.00",
    "desc": "Kovan tuulen varoitus: Länsituulta aamupäivästä alkaen 16 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 0.00 - ke 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan pohjoisen ja luoteen välisen tuulen todennäköisyys on 20 % maanantain ja tiistain välisestä yöstä tiistain ja keskiviikon väliseen yöhön.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeri, ma 15.00 - ti 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan lännen ja luoteen välisen tuulen todennäköisyys on 40 % maanantaipäivästä maanantain ja tiistain väliseen yöhön.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti sekä paikoin Pohjanlahti, la 20.13 - su 0.00",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti sekä paikoin Pohjanlahti, su 0.05 - 0.13",
    "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
    "lvl": 1
   }
