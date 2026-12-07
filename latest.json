@@ -1,48 +1,43 @@
 {
- "updated": "2026-12-06T18:02+00:00",
+ "updated": "2026-12-07T00:26+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-06",
-   "shear": 29.2,
+   "shear": 30.6,
    "srh": null,
-   "li": 4.8
+   "li": 4.3
   },
   {
    "date": "2026-12-07",
    "shear": 24.6,
    "srh": null,
-   "li": 3.5
+   "li": 3.2
   },
   {
    "date": "2026-12-08",
-   "shear": 24.6,
+   "shear": 17.8,
    "srh": null,
-   "li": 3.7
+   "li": 3.4
   },
   {
    "date": "2026-12-09",
-   "shear": 27.3,
+   "shear": 27.6,
    "srh": null,
-   "li": 13.2
+   "li": 13.4
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeri, su 17.18 - ma 0.00",
-   "desc": "Kovan tuulen varoitus: Lännen ja luoteen välistä tuulta aluksi 17 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeri, ma 16.00 - ti 0.00",
+   "desc": "Kovan tuulen varoitus: Lännen ja luoteen välistä tuulta iltapäivästä alkaen 17 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeri, ma 18.00 - ti 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lännen ja luoteen välisen tuulen todennäköisyys on 60 % maanantaina illalla ja maanantain ja tiistain välisenä yönä.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 2.00 - 18.00",
-   "desc": "Kovan tuulen varoitus: Kovan pohjoisen ja luoteen välisen tuulen todennäköisyys on 60 % maanantain ja tiistain välisestä yöstä tiistai-iltaan.",
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, ti 0.00 - 18.00",
+   "desc": "Kovan tuulen varoitus: Pohjoisen ja luoteen välistä tuulta keskiyöstä alkaen 17 m/s.",
    "lvl": 1
   }
  ],
