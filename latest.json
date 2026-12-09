@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-09T05:58+00:00",
+ "updated": "2026-12-09T21:26+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-08",
-   "shear": 17.2,
-   "srh": null,
-   "li": 6.1
-  },
-  {
    "date": "2026-12-09",
-   "shear": 27.8,
+   "shear": 15.6,
    "srh": null,
-   "li": 13.9
+   "li": 17.6
   },
   {
    "date": "2026-12-10",
-   "shear": 11.3,
+   "shear": 9.6,
    "srh": null,
-   "li": 10.6
+   "li": 11.6
   },
   {
    "date": "2026-12-11",
-   "shear": 13.0,
+   "shear": 14.9,
    "srh": null,
-   "li": 11.5
+   "li": 10.2
+  },
+  {
+   "date": "2026-12-12",
+   "shear": 9.6,
+   "srh": null,
+   "li": 14.8
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, pe 11.00 - la 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan koillistuulen todennäköisyys on 30 % perjantaipäivästä perjantain ja lauantain väliseen yöhön.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeren eteläosa, pe 2.00 - 17.00",
+   "desc": "Kovan tuulen varoitus: Kovan koillistuulen todennäköisyys on 30 % torstain ja perjantain välisestä yöstä perjantai-iltaan.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, ke 20.00 - to 8.00",
-   "desc": "Kovan tuulen varoitus: Etelätuulta illasta alkaen 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, ke 20.42 - to 6.00",
+   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 15 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Paikoin maan länsiosa, to 5.00 - 20.00",
+   "title": "Keltainen liikennesää: Paikoin maan länsiosa, to 5.00 - pe 0.00",
    "desc": "Liikennesää: Ajokeli muuttuu huonoksi aamuyöstä alkaen lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   }
