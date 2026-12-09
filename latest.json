@@ -1,53 +1,48 @@
 {
- "updated": "2026-12-08T18:50+00:00",
+ "updated": "2026-12-09T05:58+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-08",
-   "shear": 20.5,
+   "shear": 17.2,
    "srh": null,
-   "li": 4.6
+   "li": 6.1
   },
   {
    "date": "2026-12-09",
-   "shear": 27.1,
+   "shear": 27.8,
    "srh": null,
-   "li": 12.5
+   "li": 13.9
   },
   {
    "date": "2026-12-10",
-   "shear": 13.6,
+   "shear": 11.3,
    "srh": null,
-   "li": 10.5
+   "li": 10.6
   },
   {
    "date": "2026-12-11",
-   "shear": 17.1,
+   "shear": 13.0,
    "srh": null,
-   "li": 11.4
+   "li": 11.5
   }
  ],
  "warnings": [
   {
-   "title": "POISTETTU: Oranssi aallokkovaroitus: Selkämeren eteläosa, ti 17.28 - 21.00",
-   "desc": "POISTETTU: Aallokkovaroitus: Aluksi esiintyy kovaa aallokkoa, jossa merkitsevä aallonkorkeus ylittää 4 metriä.",
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, pe 11.00 - la 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan koillistuulen todennäköisyys on 30 % perjantaipäivästä perjantain ja lauantain väliseen yöhön.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeren itäosa ja Selkämeren eteläosa, ti 20.02 - ke 0.00",
-   "desc": "Kovan tuulen varoitus: Pohjoisen ja luoteen välistä tuulta aluksi 16 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, ke 20.00 - to 8.00",
+   "desc": "Kovan tuulen varoitus: Etelätuulta illasta alkaen 14 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Paikoin maan länsiosa, to 6.00 - 20.00",
-   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % torstaiaamusta torstai-iltaan lumi- tai räntäsateen vuoksi.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, ke 21.00 - to 8.00",
-   "desc": "Kovan tuulen varoitus: Kovan etelätuulen todennäköisyys on 60 % keskiviikko-illasta torstaiaamuun.",
+   "title": "Keltainen liikennesää: Paikoin maan länsiosa, to 5.00 - 20.00",
+   "desc": "Liikennesää: Ajokeli muuttuu huonoksi aamuyöstä alkaen lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   }
  ],
