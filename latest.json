@@ -1,48 +1,53 @@
 {
- "updated": "2026-12-09T21:26+00:00",
+ "updated": "2026-12-10T14:39+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-09",
-   "shear": 15.6,
-   "srh": null,
-   "li": 17.6
-  },
-  {
    "date": "2026-12-10",
-   "shear": 9.6,
+   "shear": 10.1,
    "srh": null,
-   "li": 11.6
+   "li": 10.3
   },
   {
    "date": "2026-12-11",
-   "shear": 14.9,
+   "shear": 15.9,
    "srh": null,
-   "li": 10.2
+   "li": 9.4
   },
   {
    "date": "2026-12-12",
-   "shear": 9.6,
+   "shear": 13.2,
    "srh": null,
-   "li": 14.8
+   "li": 13.6
+  },
+  {
+   "date": "2026-12-13",
+   "shear": 6.5,
+   "srh": null,
+   "li": 17.8
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeren eteläosa, pe 2.00 - 17.00",
-   "desc": "Kovan tuulen varoitus: Kovan koillistuulen todennäköisyys on 30 % torstain ja perjantain välisestä yöstä perjantai-iltaan.",
+   "title": "Keltainen liikennesää: Paikoin maan etelä- ja keskiosa, la 0.00 - su 0.00",
+   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % perjantain ja lauantain välisestä yöstä lauantain ja sunnuntain väliseen yöhön lumisateen ja pöllyävän lumen vuoksi.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, ke 20.42 - to 6.00",
-   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 15 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Ahvenanmeri ja Selkämeren eteläosa, to 17.00 - pe 0.00",
+   "desc": "Kovan tuulen varoitus: Itätuulta aluksi 15 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Paikoin maan länsiosa, to 5.00 - pe 0.00",
-   "desc": "Liikennesää: Ajokeli muuttuu huonoksi aamuyöstä alkaen lumi- tai räntäsateen vuoksi.",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Selkämeren eteläosa, pe 0.00 - 14.00",
+   "desc": "Kovan tuulen varoitus: Itätuulta keskiyöstä alkaen 15 m/s.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen liikennesää: Paikoin maan länsiosa, to 14.34 - pe 0.00",
+   "desc": "Liikennesää: Ajokeli on huono aluksi lumisateen vuoksi.",
    "lvl": 1
   }
  ],
