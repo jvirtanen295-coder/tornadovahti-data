@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-12T18:36+00:00",
+ "updated": "2026-12-13T09:13+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-12",
-   "shear": 14.1,
-   "srh": null,
-   "li": 14.0
-  },
-  {
    "date": "2026-12-13",
-   "shear": 16.1,
+   "shear": 13.6,
    "srh": null,
-   "li": 17.3
+   "li": 16.2
   },
   {
    "date": "2026-12-14",
-   "shear": 19.4,
+   "shear": 18.2,
    "srh": null,
-   "li": 19.7
+   "li": 18.8
   },
   {
    "date": "2026-12-15",
-   "shear": 25.3,
+   "shear": 27.0,
    "srh": null,
-   "li": 26.8
+   "li": 10.8
+  },
+  {
+   "date": "2026-12-16",
+   "shear": 18.1,
+   "srh": null,
+   "li": 9.6
   }
  ],
  "warnings": [
@@ -36,13 +36,8 @@
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Paikoin koko maa, la 20.23 - su 0.00",
-   "desc": "Liikennesää: Ajokeli on huono aluksi lumisateen ja pöllyävän lumen vuoksi.",
-   "lvl": 1
-  },
-  {
    "title": "Keltainen liikennesää: Paikoin maan länsiosa, ti 0.00 - ke 0.00",
-   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % maanantain ja tiistain välisestä yöstä tiistain ja keskiviikon väliseen yöhön lumisateen ja sään lauhtumisen vuoksi.",
+   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % maanantain ja tiistain välisestä yöstä tiistain ja keskiviikon väliseen yöhön lumisateen ja sään lauhtumisen vuoksi.",
    "lvl": 1
   }
  ],
