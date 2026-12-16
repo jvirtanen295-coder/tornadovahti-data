@@ -1,58 +1,48 @@
 {
- "updated": "2026-12-15T15:31+00:00",
+ "updated": "2026-12-16T08:49+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-15",
-   "shear": 25.1,
-   "srh": null,
-   "li": 11.0
-  },
-  {
    "date": "2026-12-16",
-   "shear": 29.6,
+   "shear": 30.0,
    "srh": null,
-   "li": 10.3
+   "li": 12.9
   },
   {
    "date": "2026-12-17",
-   "shear": 33.9,
+   "shear": 32.9,
    "srh": null,
-   "li": 13.1
+   "li": 12.8
   },
   {
    "date": "2026-12-18",
-   "shear": 14.4,
+   "shear": 13.6,
    "srh": null,
-   "li": 11.1
+   "li": 12.8
+  },
+  {
+   "date": "2026-12-19",
+   "shear": 12.4,
+   "srh": null,
+   "li": 17.6
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen jalankulkusää: Maan etelä- ja keskiosa, to 0.00 - 14.00",
-   "desc": "Jalankulkusää: Jalkakäytävät ovat keskiviikon ja torstain välisestä yöstä torstaipäivään 40 % todennäköisyydellä erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
+   "title": "Keltainen liikennesää: Paikoin koko maa, ke 8.56 - to 0.00",
+   "desc": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Koko maa, ke 0.00 - to 0.00",
-   "desc": "Liikennesää: Ajokeli muuttuu huonoksi keskiyöstä alkaen lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.00 - 20.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta aamuyöstä alkaen 14 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 8.00 - pe 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 80 % torstaiaamusta torstain ja perjantain väliseen yöhön.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, to 8.00 - pe 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 80 % torstaiaamusta torstain ja perjantain väliseen yöhön.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen jalankulkusää: Maan länsiosa, ke 12.00 - to 0.00",
-   "desc": "Jalankulkusää: Jalkakäytävät ovat keskipäivästä alkaen erittäin liukkaita, koska niillä oleva lumi tamppautuu liukkaaksi.",
+   "title": "Keltainen jalankulkusää: Maan etelä- ja länsiosa, ke 12.00 - to 21.00",
+   "desc": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
    "lvl": 1
   }
  ],
