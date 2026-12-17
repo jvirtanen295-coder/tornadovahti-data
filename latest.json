@@ -1,47 +1,42 @@
 {
- "updated": "2026-12-16T19:33+00:00",
+ "updated": "2026-12-17T01:51+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-16",
-   "shear": 33.2,
+   "shear": 26.4,
    "srh": null,
-   "li": 14.9
+   "li": 14.5
   },
   {
    "date": "2026-12-17",
-   "shear": 33.0,
+   "shear": 30.4,
    "srh": null,
-   "li": 13.3
+   "li": 12.3
   },
   {
    "date": "2026-12-18",
-   "shear": 13.4,
+   "shear": 15.6,
    "srh": null,
-   "li": 11.9
+   "li": 11.8
   },
   {
    "date": "2026-12-19",
-   "shear": 11.8,
+   "shear": 12.8,
    "srh": null,
-   "li": 17.4
+   "li": 15.4
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen jalankulkusää: Maan etelä- ja länsiosa, ke 20.27 - to 21.00",
+   "title": "Keltainen jalankulkusää: Maan etelä- ja paikoin keskiosa, to 0.04 - 20.00",
    "desc": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Paikoin koko maa, ke 20.27 - to 0.00",
-   "desc": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen ja sään lauhtumisen vuoksi.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeren itäosa, to 5.00 - 20.00",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, to 5.00 - 17.00",
    "desc": "Kovan tuulen varoitus: Lounaistuulta aamuyöstä alkaen 14 m/s.",
    "lvl": 1
   }
