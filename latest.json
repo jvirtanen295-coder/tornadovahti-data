@@ -1,34 +1,40 @@
 {
- "updated": "2026-12-17T18:00+00:00",
+ "updated": "2026-12-17T22:19+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-17",
-   "shear": 32.9,
+   "shear": 24.9,
    "srh": null,
-   "li": 8.3
+   "li": 7.8
   },
   {
    "date": "2026-12-18",
-   "shear": 11.9,
+   "shear": 10.5,
    "srh": null,
-   "li": 11.5
+   "li": 11.2
   },
   {
    "date": "2026-12-19",
-   "shear": 12.6,
+   "shear": 16.1,
    "srh": null,
-   "li": 15.7
+   "li": 16.0
   },
   {
    "date": "2026-12-20",
-   "shear": 5.0,
+   "shear": 6.3,
    "srh": null,
-   "li": 15.2
+   "li": 14.5
   }
  ],
- "warnings": [],
+ "warnings": [
+  {
+   "title": "Keltainen tuulivaroitus merelle: Paikoin Pohjanlahti, la 7.00 - 16.00",
+   "desc": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 30 % lauantaina aamulla ja päivällä.",
+   "lvl": 1
+  }
+ ],
  "warnings_ok": true
 }
