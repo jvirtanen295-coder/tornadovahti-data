@@ -1,18 +1,7 @@
 {
- "updated": "2026-12-18T15:06+00:00",
- "frame_time": "2026-12-18T15:00+00:00",
+ "updated": "2026-12-18T19:45+00:00",
+ "frame_time": "2026-12-18T19:40+00:00",
  "source": "RainViewer-komposiitti (sis. FMI:n tutkat)",
  "note": "Automaattinen tunnistus; sijainti ±2 km, ei Doppler-rotaatiota.",
- "cells": [
-  {
-   "lat": 62.8438,
-   "lng": 17.212,
-   "px": 198,
-   "size": 58,
-   "int": 3,
-   "dir": 304.0,
-   "spd": 2.6,
-   "id": "A"
-  }
- ]
+ "cells": []
 }
