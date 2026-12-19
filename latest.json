@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-19T00:45+00:00",
+ "updated": "2026-12-19T09:39+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-18",
-   "shear": 12.6,
-   "srh": null,
-   "li": 17.6
-  },
-  {
    "date": "2026-12-19",
-   "shear": 10.5,
+   "shear": 10.1,
    "srh": null,
-   "li": 16.4
+   "li": 16.5
   },
   {
    "date": "2026-12-20",
-   "shear": 7.8,
+   "shear": 8.4,
    "srh": null,
-   "li": 14.9
+   "li": 14.7
   },
   {
    "date": "2026-12-21",
-   "shear": 9.3,
+   "shear": 14.1,
    "srh": null,
    "li": 13.1
+  },
+  {
+   "date": "2026-12-22",
+   "shear": 11.2,
+   "srh": null,
+   "li": 12.3
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, la 6.00 - 12.00",
-   "desc": "Kovan tuulen varoitus: Etelän ja kaakon välistä tuulta aamulla ja aamupäivällä 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeren pohjoisosa ja Merenkurkku, la 8.52 - 12.00",
+   "desc": "Kovan tuulen varoitus: Etelän ja kaakon välistä tuulta aluksi 14 m/s.",
    "lvl": 1
   }
  ],
