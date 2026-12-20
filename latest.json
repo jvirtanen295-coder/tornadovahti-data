@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:50+00:00",
+ "updated": "2026-12-20T19:26+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
@@ -31,13 +31,13 @@
  ],
  "warnings": [
   {
-   "title": "Keltainen jalankulkusää: Kymenlaakso sekä paikoin maan länsiosa, su 14.38 - ma 0.00",
+   "title": "Keltainen jalankulkusää: Kymenlaakso sekä paikoin maan länsiosa, su 20.39 - ma 0.00",
    "desc": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
    "lvl": 1
   },
   {
    "title": "Keltainen jalankulkusää: Paikoin maan etelä- ja keskiosa, ma 0.00 - 23.00",
-   "desc": "Jalankulkusää: Jalkakäytävät ovat keskiyöstä alkaen erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
+   "desc": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
    "lvl": 1
   }
  ],
