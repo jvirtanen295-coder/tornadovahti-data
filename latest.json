@@ -1,40 +1,34 @@
 {
- "updated": "2026-12-21T21:14+00:00",
+ "updated": "2026-12-22T02:47+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-21",
-   "shear": 20.9,
+   "shear": 16.2,
    "srh": null,
-   "li": 15.0
+   "li": 14.8
   },
   {
    "date": "2026-12-22",
-   "shear": 14.2,
+   "shear": 13.3,
    "srh": null,
-   "li": 9.9
+   "li": 9.8
   },
   {
    "date": "2026-12-23",
-   "shear": 15.9,
+   "shear": 18.6,
    "srh": null,
-   "li": 13.1
+   "li": 13.4
   },
   {
    "date": "2026-12-24",
-   "shear": 13.0,
+   "shear": 9.0,
    "srh": null,
-   "li": 11.8
+   "li": 10.4
   }
  ],
- "warnings": [
-  {
-   "title": "Keltainen jalankulkusää: Paikoin maan etelä- ja keskiosa, ma 20.05 - ti 0.00",
-   "desc": "Jalankulkusää: Jalkakäytävät ovat aluksi erittäin liukkaita, koska niillä olevan jään päällä on vettä.",
-   "lvl": 1
-  }
- ],
+ "warnings": [],
  "warnings_ok": true
 }
