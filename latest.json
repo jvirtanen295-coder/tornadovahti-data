@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-22T19:30+00:00",
+ "updated": "2026-12-23T01:32+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-22",
-   "shear": 13.6,
+   "shear": 11.1,
    "srh": null,
-   "li": 8.9
+   "li": 12.2
   },
   {
    "date": "2026-12-23",
    "shear": 14.4,
    "srh": null,
-   "li": 13.6
+   "li": 13.5
   },
   {
    "date": "2026-12-24",
-   "shear": 10.8,
+   "shear": 12.8,
    "srh": null,
-   "li": 8.4
+   "li": 10.8
   },
   {
    "date": "2026-12-25",
-   "shear": 25.3,
+   "shear": 23.1,
    "srh": null,
-   "li": 9.6
+   "li": 10.8
   }
  ],
  "warnings": [],
