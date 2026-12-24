@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-24T10:43+00:00",
+ "updated": "2026-12-24T19:02+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-24",
-   "shear": 13.8,
+   "shear": 9.3,
    "srh": null,
-   "li": 8.9
+   "li": 8.1
   },
   {
    "date": "2026-12-25",
-   "shear": 21.1,
+   "shear": 22.6,
    "srh": null,
-   "li": 9.3
+   "li": 8.8
   },
   {
    "date": "2026-12-26",
-   "shear": 33.0,
+   "shear": 32.8,
    "srh": null,
-   "li": 11.1
+   "li": 10.3
   },
   {
    "date": "2026-12-27",
-   "shear": 30.3,
+   "shear": 28.7,
    "srh": null,
-   "li": 8.2
+   "li": 8.3
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, la 17.00 - su 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 20 % lauantaina illalla ja lauantain ja sunnuntain välisenä yönä.",
+   "title": "Keltainen tuulivaroitus merelle: Pohjanlahti, pe 12.00 - la 0.00",
+   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta keskipäivästä alkaen 15 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeri, su 0.00 - ma 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntain ja maanantain väliseen yöhön.",
+   "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeri, su 0.00 - ma 8.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä maanantaiaamuun.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Ahvenanmeri ja Pohjanlahti, pe 12.00 - la 0.00",
-   "desc": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 30 % perjantaipäivästä perjantain ja lauantain väliseen yöhön.",
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, la 15.00 - su 0.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % lauantaipäivästä lauantain ja sunnuntain väliseen yöhön.",
    "lvl": 1
   }
  ],
