@@ -1,48 +1,53 @@
 {
- "updated": "2026-12-26T01:27+00:00",
+ "updated": "2026-12-26T10:23+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-25",
-   "shear": 22.7,
-   "srh": null,
-   "li": 13.8
-  },
-  {
    "date": "2026-12-26",
-   "shear": 32.5,
+   "shear": 34.1,
    "srh": null,
-   "li": 11.9
+   "li": 11.8
   },
   {
    "date": "2026-12-27",
-   "shear": 38.3,
+   "shear": 38.5,
    "srh": null,
-   "li": 5.8
+   "li": 7.4
   },
   {
    "date": "2026-12-28",
-   "shear": 14.2,
+   "shear": 14.9,
    "srh": null,
-   "li": 6.1
+   "li": 5.6
+  },
+  {
+   "date": "2026-12-29",
+   "shear": 8.3,
+   "srh": null,
+   "li": 8.3
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, su 0.00 - ma 0.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 17 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Kaikki merialueet, ma 0.00 - 11.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % sunnuntain ja maanantain välisenä yönä ja maanantaina aamulla.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, la 17.00 - su 0.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta illalla 15 m/s.",
    "lvl": 1
   },
   {
    "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 0.00 - 16.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 15 m/s.",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 17 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, la 20.00 - su 0.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta iltayöllä 15 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti ja Pohjois-Itämeri, su 0.00 - ma 0.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 17 m/s.",
    "lvl": 1
   }
  ],
