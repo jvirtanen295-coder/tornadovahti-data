@@ -1,28 +1,68 @@
 {
- "updated": "2026-12-26T05:53+00:00",
- "frame_time": "2026-12-26T05:50+00:00",
+ "updated": "2026-12-26T12:32+00:00",
+ "frame_time": "2026-12-26T12:30+00:00",
  "source": "RainViewer-komposiitti (sis. FMI:n tutkat)",
  "note": "Automaattinen tunnistus; sijainti ±2 km, ei Doppler-rotaatiota.",
  "cells": [
   {
-   "lat": 60.3137,
-   "lng": 25.0854,
-   "px": 178,
-   "size": 86,
+   "lat": 60.2958,
+   "lng": 23.8557,
+   "px": 216,
+   "size": 15,
    "int": 3,
-   "dir": 232.0,
-   "spd": 2.3,
+   "dir": 93.0,
+   "spd": 20.6,
    "id": "A"
   },
   {
-   "lat": 60.3777,
-   "lng": 24.9271,
-   "px": 147,
-   "size": 26,
-   "int": 1,
-   "dir": 248.0,
-   "spd": 6.5,
+   "lat": 62.318,
+   "lng": 17.2864,
+   "px": 206,
+   "size": 3497,
+   "int": 3,
+   "dir": 113.0,
+   "spd": 31.5,
    "id": "B"
+  },
+  {
+   "lat": 61.8292,
+   "lng": 23.4227,
+   "px": 206,
+   "size": 7635,
+   "int": 3,
+   "dir": 107.0,
+   "spd": 21.5,
+   "id": "C"
+  },
+  {
+   "lat": 61.9559,
+   "lng": 17.0381,
+   "px": 206,
+   "size": 2033,
+   "int": 3,
+   "dir": 104.0,
+   "spd": 9.9,
+   "id": "D"
+  },
+  {
+   "lat": 61.7216,
+   "lng": 20.7094,
+   "px": 206,
+   "size": 380,
+   "int": 3,
+   "dir": 88.0,
+   "spd": 21.7,
+   "id": "E"
+  },
+  {
+   "lat": 61.3902,
+   "lng": 19.8191,
+   "px": 206,
+   "size": 2272,
+   "int": 3,
+   "dir": 139.0,
+   "spd": 23.6,
+   "id": "F"
   }
  ]
 }
