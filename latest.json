@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-27T13:43+00:00",
+ "updated": "2026-12-27T20:20+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-27",
-   "shear": 32.9,
+   "shear": 36.3,
    "srh": null,
-   "li": 6.8
+   "li": 6.6
   },
   {
    "date": "2026-12-28",
-   "shear": 14.0,
+   "shear": 13.2,
    "srh": null,
-   "li": 5.4
+   "li": 5.2
   },
   {
    "date": "2026-12-29",
-   "shear": 6.0,
+   "shear": 6.2,
    "srh": null,
-   "li": 6.5
+   "li": 6.2
   },
   {
    "date": "2026-12-30",
-   "shear": 11.0,
+   "shear": 14.1,
    "srh": null,
-   "li": 6.7
+   "li": 7.0
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Perämeren pohjoisosa, ma 0.00 - 13.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta keskiyöstä alkaen 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahti, ma 0.00 - 4.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 17 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 14.58 - 18.00",
-   "desc": "Kovan tuulen varoitus: Etelän ja lounaan välistä tuulta aluksi 16 m/s.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus maa-alueille: Paikoin maan eteläosa, su 14.58 - ma 0.00",
+   "title": "Keltainen tuulivaroitus maa-alueille: Paikoin maan eteläosa, su 20.09 - ma 0.00",
    "desc": "Tuulivaroitus maa-alueille: Lounaistuuli on voimakasta aluksi, tuulen nopeus puuskissa 20 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti, ma 0.00 - 4.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta yöllä 17 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 20.09 - ma 0.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 18 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Paikoin kaikki merialueet, su 18.00 - ma 0.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 18 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Ahvenanmeri ja Selkämeren eteläosa, su 20.09 - ma 0.00",
+   "desc": "Kovan tuulen varoitus: Länsituulta aluksi 18 m/s.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Perämeren pohjoisosa, ma 0.00 - 13.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
    "lvl": 1
   }
  ],
