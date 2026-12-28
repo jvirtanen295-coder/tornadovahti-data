@@ -1,50 +1,34 @@
 {
- "updated": "2026-12-28T11:59+00:00",
+ "updated": "2026-12-28T22:47+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-28",
-   "shear": 16.5,
+   "shear": 12.0,
    "srh": null,
-   "li": 4.5
+   "li": 4.9
   },
   {
    "date": "2026-12-29",
-   "shear": 7.4,
+   "shear": 9.1,
+   "srh": null,
+   "li": 5.9
+  },
+  {
+   "date": "2026-12-30",
+   "shear": 18.2,
    "srh": null,
    "li": 6.2
   },
   {
-   "date": "2026-12-30",
-   "shear": 21.6,
-   "srh": null,
-   "li": 5.2
-  },
-  {
    "date": "2026-12-31",
-   "shear": 17.3,
+   "shear": 19.1,
    "srh": null,
-   "li": 9.0
+   "li": 8.5
   }
  ],
- "warnings": [
-  {
-   "title": "Keltainen liikennesää: Maan keskiosa, to 0.00 - pe 0.00",
-   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön lumi- tai räntäsateen vuoksi.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Perämeri, ma 11.47 - 14.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeren itäosa, ma 11.47 - ti 0.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
-   "lvl": 1
-  }
- ],
+ "warnings": [],
  "warnings_ok": true
 }
