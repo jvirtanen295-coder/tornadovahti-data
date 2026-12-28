@@ -1,58 +1,48 @@
 {
- "updated": "2026-12-28T01:26+00:00",
+ "updated": "2026-12-28T11:59+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-27",
-   "shear": 15.7,
-   "srh": null,
-   "li": 6.0
-  },
-  {
    "date": "2026-12-28",
-   "shear": 15.5,
+   "shear": 16.5,
    "srh": null,
-   "li": 5.0
+   "li": 4.5
   },
   {
    "date": "2026-12-29",
-   "shear": 8.9,
+   "shear": 7.4,
    "srh": null,
-   "li": 6.3
+   "li": 6.2
   },
   {
    "date": "2026-12-30",
-   "shear": 16.3,
+   "shear": 21.6,
    "srh": null,
-   "li": 5.9
+   "li": 5.2
+  },
+  {
+   "date": "2026-12-31",
+   "shear": 17.3,
+   "srh": null,
+   "li": 9.0
   }
  ],
  "warnings": [
-  {
-   "title": "POISTETTU: Keltainen tuulivaroitus merelle: Suomenlahti, ma 0.00 - 4.00",
-   "desc": "POISTETTU: Kovan tuulen varoitus: Lounaistuulta aluksi 17 m/s.",
-   "lvl": 1
-  },
   {
    "title": "Keltainen liikennesää: Maan keskiosa, to 0.00 - pe 0.00",
    "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 30 % keskiviikon ja torstain välisestä yöstä torstain ja perjantain väliseen yöhön lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeren itäosa, ma 11.00 - ti 0.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aamupäivästä alkaen 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Perämeri, ma 11.47 - 14.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahti, ma 0.07 - 5.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 17 m/s.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Perämeri, ma 5.00 - 14.00",
-   "desc": "Kovan tuulen varoitus: Lounaistuulta aamuyöstä alkaen 14 m/s.",
+   "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeren itäosa, ma 11.47 - ti 0.00",
+   "desc": "Kovan tuulen varoitus: Lounaistuulta aluksi 14 m/s.",
    "lvl": 1
   }
  ],
