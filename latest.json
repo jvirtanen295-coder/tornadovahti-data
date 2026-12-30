@@ -1,34 +1,45 @@
 {
- "updated": "2026-12-30T06:56+00:00",
+ "updated": "2026-12-30T17:12+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
-   "date": "2026-12-29",
-   "shear": 2.7,
-   "srh": null,
-   "li": 6.1
-  },
-  {
    "date": "2026-12-30",
-   "shear": 10.5,
+   "shear": 12.1,
    "srh": null,
-   "li": 5.8
+   "li": 5.0
   },
   {
    "date": "2026-12-31",
-   "shear": 16.9,
+   "shear": 15.0,
    "srh": null,
-   "li": 9.7
+   "li": 8.6
   },
   {
    "date": "2027-01-01",
-   "shear": 14.3,
+   "shear": 16.5,
    "srh": null,
-   "li": 4.5
+   "li": 4.7
+  },
+  {
+   "date": "2027-01-02",
+   "shear": 11.9,
+   "srh": null,
+   "li": 4.3
   }
  ],
- "warnings": [],
+ "warnings": [
+  {
+   "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeri, pe 2.00 - 5.00",
+   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 40 % torstain ja perjantain välisenä yönä.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen tuulivaroitus merelle: Selkämeri, pe 5.00 - 14.00",
+   "desc": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 40 % perjantaina aamulla ja päivällä.",
+   "lvl": 1
+  }
+ ],
  "warnings_ok": true
 }
