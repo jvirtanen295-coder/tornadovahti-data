@@ -1,58 +1,48 @@
 {
- "updated": "2026-12-31T17:24+00:00",
+ "updated": "2026-12-31T23:48+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-31",
-   "shear": 21.5,
+   "shear": 20.1,
    "srh": null,
-   "li": 8.6
+   "li": 8.8
   },
   {
    "date": "2027-01-01",
-   "shear": 11.9,
+   "shear": 13.7,
    "srh": null,
-   "li": 5.7
+   "li": 5.9
   },
   {
    "date": "2027-01-02",
-   "shear": 11.0,
+   "shear": 11.7,
    "srh": null,
-   "li": 4.3
+   "li": 5.1
   },
   {
    "date": "2027-01-03",
-   "shear": 11.7,
+   "shear": 10.9,
    "srh": null,
    "li": 9.5
   }
  ],
  "warnings": [
   {
-   "title": "POISTETTU: Keltainen liikennesää: Maan keski- ja paikoin pohjoisosa, pe 2.00 - 10.00",
-   "desc": "POISTETTU: Liikennesää: Ajokeli muuttuu huonoksi yöllä ja aamulla lumi- tai räntäsateen vuoksi.",
+   "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, pe 0.10 - la 0.00",
+   "desc": "Liikennesää: Ajokeli on huono aluksi lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   },
   {
-   "title": "POISTETTU: Keltainen liikennesää: Paikoin koko maa, pe 14.00 - la 0.00",
-   "desc": "POISTETTU: Liikennesää: Ajokeli muuttuu huonoksi iltapäivästä alkaen lumisateen vuoksi.",
+   "title": "Keltainen liikennesää: Paikoin koko maa, su 0.00 - 20.00",
+   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntai-iltaan lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Maan itä- ja paikoin länsiosa, su 0.00 - 14.00",
-   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntaipäivään lumi- tai räntäsateen vuoksi.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen tuulivaroitus merelle: Suomenlahden länsiosa ja Pohjois-Itämeren itäosa, pe 20.00 - la 5.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 30 % perjantaina illalla ja perjantain ja lauantain välisenä yönä.",
-   "lvl": 1
-  },
-  {
-   "title": "Keltainen liikennesää: Maan keski- ja paikoin pohjoisosa, pe 0.00 - la 0.00",
-   "desc": "Liikennesää: Ajokeli muuttuu huonoksi keskiyöstä alkaen lumi- tai räntäsateen vuoksi.",
+   "title": "Keltainen liikennesää: Paikoin koko maa, pe 12.00 - la 0.00",
+   "desc": "Liikennesää: Ajokeli muuttuu huonoksi keskipäivästä alkaen lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   }
  ],
