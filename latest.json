@@ -1,48 +1,53 @@
 {
- "updated": "2026-12-30T23:50+00:00",
+ "updated": "2026-12-31T06:56+00:00",
  "place": "Pori",
  "source": "ECMWF open data (CC BY 4.0) + Ilmatieteen laitos CAP",
  "note": "Yksinkertaistettu laskenta harvasta profiilista.",
  "days": [
   {
    "date": "2026-12-30",
-   "shear": 14.0,
+   "shear": 14.3,
    "srh": null,
-   "li": 5.1
+   "li": 10.0
   },
   {
    "date": "2026-12-31",
-   "shear": 23.3,
+   "shear": 20.5,
    "srh": null,
    "li": 9.1
   },
   {
    "date": "2027-01-01",
-   "shear": 14.5,
+   "shear": 12.4,
    "srh": null,
-   "li": 4.9
+   "li": 7.1
   },
   {
    "date": "2027-01-02",
-   "shear": 12.2,
+   "shear": 13.2,
    "srh": null,
-   "li": 4.9
+   "li": 4.2
   }
  ],
  "warnings": [
   {
-   "title": "Keltainen tuulivaroitus merelle: Selkämeri, pe 5.00 - 14.00",
-   "desc": "Kovan tuulen varoitus: Kovan etelän ja lounaan välisen tuulen todennäköisyys on 40 % perjantaina aamulla ja päivällä.",
+   "title": "Keltainen liikennesää: Paikoin koko maa, pe 14.00 - la 0.00",
+   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % perjantaipäivästä perjantain ja lauantain väliseen yöhön lumisateen vuoksi.",
    "lvl": 1
   },
   {
-   "title": "Keltainen liikennesää: Paikoin maan keski- ja pohjoisosa, pe 2.00 - 14.00",
-   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 40 % torstain ja perjantain välisestä yöstä perjantaipäivään lumi- tai räntäsateen vuoksi.",
+   "title": "Keltainen tuulivaroitus merelle: Selkämeri, pe 2.00 - 12.00",
+   "desc": "Kovan tuulen varoitus: Etelätuulta yöstä alkaen 14 m/s.",
    "lvl": 1
   },
   {
-   "title": "Keltainen tuulivaroitus merelle: Pohjois-Itämeri, pe 2.00 - 5.00",
-   "desc": "Kovan tuulen varoitus: Kovan lounaistuulen todennäköisyys on 40 % torstain ja perjantain välisenä yönä.",
+   "title": "Keltainen liikennesää: Maan keski- ja paikoin pohjoisosa, pe 2.00 - 10.00",
+   "desc": "Liikennesää: Ajokeli muuttuu huonoksi yöllä ja aamulla lumi- tai räntäsateen vuoksi.",
+   "lvl": 1
+  },
+  {
+   "title": "Keltainen liikennesää: Maan itä- ja paikoin länsiosa, su 0.00 - 14.00",
+   "desc": "Liikennesää: Huonon ajokelin todennäköisyys on 20 % lauantain ja sunnuntain välisestä yöstä sunnuntaipäivään lumi- tai räntäsateen vuoksi.",
    "lvl": 1
   }
  ],
